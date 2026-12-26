@@ -7,7 +7,7 @@ A password strength checker built with HTML, CSS and JavaScript.
 - Checklist for length, lowercase, uppercase, number and symbol
 - Show/hide password
 
-![Screenshot](screenshot.png)
+![Screenshot](Screenshot.png)
 
 ## Built With
 - **HTML5** for the page structure
